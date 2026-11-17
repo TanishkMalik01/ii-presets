@@ -1,0 +1,21 @@
+{
+    "schema": 1,
+    "name": "Olive",
+    "author": "TanishkMalik01",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 31,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-00801486.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-11-17",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.jpg",
+    "banner": "banner.jpg"
+}

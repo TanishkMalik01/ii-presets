@@ -1,0 +1,20 @@
+{
+    "schema": 1,
+    "author": "TanishkMalik01",
+    "presets": [
+        {
+            "id": "olive",
+            "name": "Olive",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 31,
+            "path": "presets/olive",
+            "updatedAt": "2026-11-17T05:08:30Z",
+            "wallpaper": "presets/olive/wallpaper.jpg",
+            "banner": "presets/olive/banner.jpg",
+            "screenshots": [
+                "presets/olive/screenshots/1-00801486.png"
+            ]
+        }
+    ]
+}
