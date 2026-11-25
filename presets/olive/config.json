@@ -146,13 +146,17 @@
                     "eDP-1": {
                         "scale": 1.05,
                         "x": 136.5,
-                        "y": 624
+                        "y": 624,
+                        "refWidth": 1920,
+                        "refHeight": 1080
                     }
                 },
                 "scale": 1.05,
                 "widgetId": "media_android",
                 "x": 136.5,
-                "y": 624
+                "y": 624,
+                "refWidth": 1920,
+                "refHeight": 1080
             },
             {
                 "id": "widget_clock_capsule_1794563895469",
@@ -161,12 +165,16 @@
                 "positions": {
                     "eDP-1": {
                         "x": 1410,
-                        "y": 830
+                        "y": 830,
+                        "refWidth": 1920,
+                        "refHeight": 1080
                     }
                 },
                 "widgetId": "clock_capsule",
                 "x": 1410,
-                "y": 830
+                "y": 830,
+                "refWidth": 1920,
+                "refHeight": 1080
             },
             {
                 "id": "widget_resource_tiles_1794564165707",
@@ -175,12 +183,16 @@
                 "positions": {
                     "eDP-1": {
                         "x": 120,
-                        "y": 880
+                        "y": 880,
+                        "refWidth": 1920,
+                        "refHeight": 1080
                     }
                 },
                 "widgetId": "resource_tiles",
                 "x": 120,
-                "y": 880
+                "y": 880,
+                "refWidth": 1920,
+                "refHeight": 1080
             }
         ],
         "animateWallpaperChanges": true,
