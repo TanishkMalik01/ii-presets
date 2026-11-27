@@ -4,7 +4,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 
 ## Available Presets
 
-- **Olive** (`olive`, v1.0.1)
+- **Olive** (`olive`, v1.0.2)
 
 ## How to Install
 
