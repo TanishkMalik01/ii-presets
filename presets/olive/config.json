@@ -11,6 +11,7 @@
         },
         "blur": {
             "advancedOptions": false,
+            "appWindows": true,
             "brightness": 1.014,
             "contrast": 1.008,
             "ignoreOpacity": true,
@@ -90,6 +91,8 @@
             },
             "type": "auto"
         },
+        "qrDecoration": true,
+        "qrStyle": "blob",
         "roundingValue": 28,
         "scrollAnimations": false,
         "scrollFadeMask": false,
@@ -256,6 +259,7 @@
             },
             "enableBackgroundAnimation": true,
             "immersive": true,
+            "kineticBeatShake": true,
             "kineticFisheye": true,
             "kineticLyrics": true,
             "lyricsOffsetMs": 0,
@@ -333,33 +337,116 @@
                 "y": 100
             },
             "at_a_glance": {
-                "animateContent": true,
-                "calendarWindowMinutes": 60,
-                "dualColumnMode": false,
-                "enable": false,
-                "enableCalendar": true,
-                "enableEmail": true,
-                "enableKdeConnect": true,
-                "enableLocalSend": true,
-                "enableMedia": true,
-                "enableSports": true,
-                "enableTodo": true,
-                "enableWeather": true,
-                "placementStrategy": "free",
-                "servicePriority": [
-                    "media",
-                    "calendar",
-                    "sports",
-                    "todo",
-                    "email",
-                    "localsend",
-                    "kdeconnect",
-                    "fallback"
+                "animateChanges": true,
+                "complicationOnDate": "always",
+                "complications": [
+                    {
+                        "enabled": true,
+                        "id": "c-weather",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "showCondition": false
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "weather"
+                    },
+                    {
+                        "enabled": true,
+                        "id": "c-alarm",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "hoursAhead": 12,
+                            "includePhone": true
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "alarm"
+                    }
                 ],
-                "showLocation": true,
-                "showSeparators": true,
-                "showServiceLabel": false,
-                "sportsWindowHours": 12,
+                "complicationsFirst": false,
+                "enable": false,
+                "expandedEnabled": true,
+                "expandedOpenMode": "expanded",
+                "extraPadding": false,
+                "hideSensitive": "none",
+                "invisibleControls": false,
+                "layout": "horizontal",
+                "materialYouStyle": false,
+                "pageControlStyle": "dots",
+                "pinMode": "none",
+                "pinPosition": 1,
+                "pinTargetId": "",
+                "placementStrategy": "free",
+                "showPageControls": true,
+                "singlePage": false,
+                "targets": [
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-glance",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "hidden": [],
+                            "sportsWindowHours": 12
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "glance"
+                    },
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-calendar",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "dismissedEvents": [],
+                            "postEventMinutes": -1,
+                            "preEventMinutes": 60,
+                            "showAllDay": false,
+                            "showLocation": true,
+                            "showUnconfirmed": true
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "calendar"
+                    },
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-music",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "dismissedApps": [],
+                            "showAlbumArt": true,
+                            "showWhenPaused": false
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "music"
+                    },
+                    {
+                        "disableSubComplication": false,
+                        "enabled": true,
+                        "id": "t-date",
+                        "requireAll": [],
+                        "requireAny": [],
+                        "settings": {
+                            "dateFormat": ""
+                        },
+                        "showOnDesktop": true,
+                        "showOnLock": true,
+                        "type": "date"
+                    }
+                ],
+                "textShadow": true,
+                "tintColour": "automatic",
+                "whenUnavailable": "date",
                 "widgetSize": 100,
                 "widthCells": 3,
                 "x": 400,
@@ -1799,6 +1886,7 @@
         "clock": {
             "colorMode": "primary",
             "secondaryOpposite": false,
+            "showDayName": true,
             "showPrimary": true,
             "showSecondary": true,
             "showSeconds": false,
@@ -1876,6 +1964,7 @@
             "disableBatteryGlance": true,
             "disableBluetooth": false,
             "disableClipboard": false,
+            "disableDate": true,
             "disableDictation": false,
             "disableDiscordVoice": false,
             "disableEarbuds": false,
@@ -2040,6 +2129,9 @@
             "showUnit": false,
             "unit": "bytes"
         },
+        "notificationButton": {
+            "colorMode": "secondaryContainer"
+        },
         "onlyShowOnSingleMonitor": false,
         "passwordManager": {
             "autoLock": 15,
@@ -2047,6 +2139,7 @@
             "colorMode": "primary",
             "lockWithScreen": true,
             "provider": "auto",
+            "quickUnlock": false,
             "suggestForWindow": true
         },
         "policies": {
@@ -2363,7 +2456,11 @@
             "upcomingHorizonDays": 14
         }
     },
-    "configVersion": 31,
+    "calendarApp": {
+        "enable": true,
+        "openFloating": true
+    },
+    "configVersion": 34,
     "conflictKiller": {
         "autoKillNotificationDaemons": false,
         "autoKillTrays": false
@@ -2419,6 +2516,7 @@
         "enablePreview": true,
         "enableShapeMask": false,
         "height": 60,
+        "hideOnEmptyWorkspace": false,
         "hoverRegionHeight": 2,
         "hoverToReveal": true,
         "iconSpacing": -4,
@@ -2436,6 +2534,7 @@
         "mediaSquare": false,
         "monochromeIcons": true,
         "notificationAnimation": "bounce",
+        "onlyShowOnSingleMonitor": true,
         "pinnedOnStartup": false,
         "position": "left",
         "runningIndicatorLength": 10,
@@ -2470,6 +2569,7 @@
         },
         "behavior": {
             "autoHide": false,
+            "clickToOpenDashboard": false,
             "collapseGraceMs": 450,
             "dashboardDwellMs": 320,
             "hideOnFullscreen": true,
@@ -2490,7 +2590,7 @@
             "photoWidgetImages": {},
             "photoWidgetPath": "$HOME/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Wallpaper Alchemy - Haimiya Mio Dark Anime 4K Wallpaper.jpg",
             "quickToggles": {
-                "columns": 6,
+                "columns": 7,
                 "layoutVersion": 2,
                 "pages": [
                     [
@@ -2567,46 +2667,16 @@
                             "type": "systemResourcesWidget"
                         },
                         {
-                            "id": "dnsOverTls",
-                            "sizeH": 1,
-                            "sizeW": 1,
-                            "type": "dnsOverTls"
-                        },
-                        {
-                            "id": "fullCalendarWidget",
-                            "sizeH": 4,
-                            "sizeW": 2,
-                            "type": "fullCalendarWidget"
-                        },
-                        {
-                            "id": "cloudflareWarp",
-                            "sizeH": 1,
-                            "sizeW": 1,
-                            "type": "cloudflareWarp"
-                        },
-                        {
                             "id": "speedTest",
                             "sizeH": 1,
                             "sizeW": 2,
                             "type": "speedTest"
                         },
                         {
-                            "id": "antiFlashbang",
-                            "sizeH": 1,
-                            "sizeW": 2,
-                            "type": "antiFlashbang"
-                        },
-                        {
                             "id": "powerProfile",
                             "sizeH": 1,
                             "sizeW": 0,
                             "type": "powerProfile"
-                        },
-                        {
-                            "id": "phoneMirror",
-                            "sizeH": 1,
-                            "sizeW": 1,
-                            "type": "phoneMirror"
                         },
                         {
                             "id": "kdeConnect",
@@ -2619,37 +2689,6 @@
                             "sizeH": 1,
                             "sizeW": 2,
                             "type": "trayWidget"
-                        },
-                        {
-                            "id": "weatherIconShape",
-                            "sizeH": 1,
-                            "sizeW": 1,
-                            "type": "weatherIconShape"
-                        },
-                        {
-                            "id": "gameMode",
-                            "sizeH": 1,
-                            "sizeW": 1,
-                            "type": "gameMode"
-                        },
-                        {
-                            "id": "photoWidget",
-                            "imagePath": "$HOME/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Wallpaper Alchemy - Haimiya Mio Dark Anime 4K Wallpaper.jpg",
-                            "sizeH": 2,
-                            "sizeW": 2,
-                            "type": "photoWidget"
-                        },
-                        {
-                            "id": "sportsCard",
-                            "sizeH": 2,
-                            "sizeW": 2,
-                            "type": "sportsCard"
-                        },
-                        {
-                            "id": "idleInhibitor",
-                            "sizeH": 1,
-                            "sizeW": 0,
-                            "type": "idleInhibitor"
                         }
                     ]
                 ],
@@ -2717,6 +2756,11 @@
             },
             "colorPicker": {
                 "enable": true
+            },
+            "date": {
+                "enable": false,
+                "notchHeight": 36,
+                "side": "right"
             },
             "dictation": {
                 "enable": true,
@@ -2904,6 +2948,10 @@
             "topographyStrength": 100
         }
     },
+    "emailApp": {
+        "enable": true,
+        "openFloating": true
+    },
     "hacks": {
         "arbitraryRaceConditionDelay": 20
     },
@@ -2972,6 +3020,145 @@
             120
         ],
         "warnLeadSec": 60
+    },
+    "iiTools": {
+        "audio": {
+            "enable": true
+        },
+        "calendar": {
+            "colors": true,
+            "dedupe": true,
+            "enable": true,
+            "hidden": [],
+            "hideDeclined": true,
+            "notify": false,
+            "prefer": "khal",
+            "shown": [],
+            "write": true
+        },
+        "callAudio": {
+            "auto": true,
+            "enable": true
+        },
+        "calls": {
+            "enable": true,
+            "pauseMedia": true
+        },
+        "camera": {
+            "enable": true,
+            "output": "auto",
+            "useDroidcam": false
+        },
+        "clipboard": {
+            "enable": true,
+            "history": true
+        },
+        "deck": {
+            "commands": [],
+            "enable": true
+        },
+        "dnd": {
+            "enable": true,
+            "modes": [],
+            "phoneFollowsShell": true,
+            "phoneTurnsOn": "",
+            "shellFollowsPhone": true
+        },
+        "draw": {
+            "enable": true
+        },
+        "enable": true,
+        "files": {
+            "enable": true
+        },
+        "focus": {
+            "enable": true
+        },
+        "gallery": {
+            "enable": true
+        },
+        "handoff": {
+            "onLock": true
+        },
+        "liveUpdates": {
+            "enable": true
+        },
+        "look": {
+            "enable": true
+        },
+        "media": {
+            "enable": true
+        },
+        "mic": {
+            "enable": true,
+            "useDroidcam": false
+        },
+        "notifications": {
+            "enable": true
+        },
+        "otp": {
+            "autoCopy": true,
+            "clearAfter": 60,
+            "enable": true
+        },
+        "pcLink": {
+            "clipboard": true,
+            "enable": true
+        },
+        "pcLive": {
+            "enable": true
+        },
+        "pcMedia": {
+            "enable": true
+        },
+        "perf": {
+            "enable": true
+        },
+        "phoneData": {
+            "enable": true
+        },
+        "port": 47210,
+        "present": {
+            "enable": true
+        },
+        "primary": true,
+        "remote": {
+            "enable": true,
+            "power": true
+        },
+        "screen": {
+            "enable": true,
+            "keepPcAudio": true,
+            "wireless": true
+        },
+        "screenshots": {
+            "autoToPhone": true,
+            "enable": true
+        },
+        "share": {
+            "enable": true
+        },
+        "tailscale": {
+            "enable": true
+        },
+        "touchpad": {
+            "enable": true
+        },
+        "usage": {
+            "enable": true
+        },
+        "voice": {
+            "enable": true
+        },
+        "wallSync": {
+            "enable": true
+        },
+        "wallpaper": {
+            "enable": true
+        },
+        "wol": {
+            "enable": true
+        }
     },
     "interactions": {
         "deadPixelWorkaround": {
@@ -3540,7 +3727,7 @@
                 "showAppIcons": true,
                 "systemDecorations": true
             },
-            "bitRate": "8M",
+            "bitRate": "20M",
             "clipboardSync": true,
             "embed": {
                 "keepWarmSeconds": 120
@@ -3552,6 +3739,8 @@
             "noAudio": false,
             "noPowerOn": false,
             "recording": {
+                "bitRate": "24M",
+                "maxFps": 60,
                 "withAudio": true
             },
             "showTerminal": false,
@@ -3559,6 +3748,13 @@
             "stayAwake": false,
             "turnScreenOff": false,
             "videoBuffer": 0,
+            "wireless": {
+                "bitRate": "14M",
+                "codec": "auto",
+                "limit": false,
+                "maxFps": 120,
+                "maxSize": 0
+            },
             "wirelessPort": "5555"
         },
         "webcam": {
@@ -3747,6 +3943,7 @@
             "valueScroll": true,
             "visualize": false
         },
+        "dashboardEnabled": true,
         "dashboardEntranceAnimations": true,
         "dashboardHeader": {
             "avatarShape": "Cookie9Sided",
@@ -3755,6 +3952,7 @@
             "profileImageType": "user_profile",
             "textMode": "uptime"
         },
+        "dashboardStyle": "sidebar",
         "dashboardSubHeader": {
             "customText": "",
             "greetingSubtextMode": "uptime"
@@ -4220,7 +4418,8 @@
         "peekWholeWorkspace": false,
         "searchAnywhere": false,
         "showKeyHints": true,
-        "showThumbnails": true
+        "showThumbnails": true,
+        "snappySwitch": true
     },
     "windows": {
         "centerTitle": true,
