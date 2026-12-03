@@ -3,13 +3,18 @@
     "name": "Olive",
     "author": "TanishkMalik01",
     "description": "",
-    "version": "1.0.4",
-    "configVersion": 34,
+    "version": "1.0.5",
+    "configVersion": 35,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-00801486.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.5",
+            "date": "2026-12-03",
+            "notes": "minor"
+        },
         {
             "version": "1.0.4",
             "date": "2026-11-28",

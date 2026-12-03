@@ -89,7 +89,7 @@
                     "tertiary": ""
                 }
             },
-            "type": "auto"
+            "type": "scheme-auto"
         },
         "qrDecoration": true,
         "qrStyle": "blob",
@@ -154,12 +154,12 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "scale": 1.05,
                 "widgetId": "media_android",
                 "x": 136.5,
-                "y": 624,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 624
             },
             {
                 "id": "widget_clock_capsule_1794563895469",
@@ -173,11 +173,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "clock_capsule",
                 "x": 1410,
-                "y": 830,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 830
             },
             {
                 "id": "widget_resource_tiles_1794564165707",
@@ -185,25 +185,46 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 120,
+                        "x": 124.19999999999999,
                         "y": 880,
                         "refWidth": 1920,
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "resource_tiles",
-                "x": 120,
-                "y": 880,
+                "x": 124.19999999999999,
+                "y": 880
+            },
+            {
+                "id": "widget_mobile_battery_1795842336221",
+                "lockBehavior": "hide",
+                "monitors": [
+                    "eDP-1"
+                ],
+                "placementStrategy": "free",
+                "positions": {
+                    "eDP-1": {
+                        "x": 124.19999999999999,
+                        "y": 368,
+                        "refWidth": 1920,
+                        "refHeight": 1080
+                    }
+                },
+                "widgetId": "mobile_battery",
+                "x": 124.19999999999999,
+                "y": 368,
                 "refWidth": 1920,
                 "refHeight": 1080
             }
         ],
         "animateWallpaperChanges": true,
         "blurGradientExperiment": false,
-        "blurWhenWindowsOpen": true,
+        "blurWhenWindowsOpen": false,
         "blurWhenWindowsOpenRadius": 30,
         "centeredBackground": "#000000",
-        "cheatsheetZoomOut": true,
+        "cheatsheetZoomOut": false,
         "desktopIconScale": 1.5,
         "desktopIcons": {
             "autoArrange": false,
@@ -243,7 +264,7 @@
         "lightModeWallpaperPath": "$HOME/Pictures/Wallpapers/windows-11-day.jpg",
         "lockscreenWallpaperPath": "$HOME/Pictures/Wallpapers/black_chrometype_wallpaper.mp4",
         "materialShapeScale": 1.08,
-        "materialShapeShadow": false,
+        "materialShapeShadow": true,
         "mediaMode": {
             "backgroundAnimation": {
                 "enable": true,
@@ -259,8 +280,8 @@
             },
             "enableBackgroundAnimation": true,
             "immersive": true,
-            "kineticBeatShake": true,
-            "kineticFisheye": true,
+            "kineticBeatShake": false,
+            "kineticFisheye": false,
             "kineticLyrics": true,
             "lyricsOffsetMs": 0,
             "musicVideo": {
@@ -279,11 +300,11 @@
                 "textHighlightStyle": 1
             },
             "togglePerMonitor": true,
-            "visualizerMode": 1
+            "visualizerMode": 4
         },
         "monitorWallpapers": [],
-        "overviewBackgroundStyle": "card-lift",
-        "overviewZoomOut": true,
+        "overviewBackgroundStyle": "material-shape",
+        "overviewZoomOut": false,
         "parallax": {
             "autoVertical": false,
             "enableSidebar": false,
@@ -291,10 +312,10 @@
             "intensity": 6,
             "invertHorizontal": false,
             "invertVertical": false,
-            "loop": true,
+            "loop": false,
             "vertical": false,
             "widgetsFactor": 1.2,
-            "workspaceZoom": 1.07
+            "workspaceZoom": 1
         },
         "realGnomeAllMonitors": false,
         "referenceResolution": {
@@ -316,7 +337,7 @@
         "wallpaperAnimation": "pixelate",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "",
-        "wallpaperPath": "$HOME/.config/illogical-impulse/presets/Olive.jpg",
+        "wallpaperPath": "$HOME/Pictures/Wallpapers/Skull.jpg",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -1004,6 +1025,27 @@
                 "widgetSize": 100,
                 "x": 400,
                 "y": 120
+            },
+            "github_contributions": {
+                "colorMode": "github",
+                "highlightToday": true,
+                "showLabels": true,
+                "showLegend": true,
+                "showStats": true
+            },
+            "github_contributions_1x2": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "github_contributions_2x1": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
             },
             "gridStep": 10,
             "grid_card_clock": {
@@ -1800,6 +1842,13 @@
                 "x": 200,
                 "y": 200
             },
+            "wellbeing_vitals": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "widgetsScale": 1,
             "wifi_pill": {
                 "enable": false,
@@ -1809,8 +1858,8 @@
                 "y": 200
             }
         },
-        "windowZoomLiveCapture": true,
-        "windowZoomOnOverview": true,
+        "windowZoomLiveCapture": false,
+        "windowZoomOnOverview": false,
         "workspaceBlur": false,
         "wpeDisableMouse": false,
         "wpeDisableParallax": false,
@@ -1823,7 +1872,7 @@
         "wpeScreenSpan": "",
         "wpeSilent": true,
         "wpeVolume": 50,
-        "zoomOutEnabled": true,
+        "zoomOutEnabled": false,
         "zoomOutStyle": 2
     },
     "bar": {
@@ -1941,6 +1990,7 @@
         "dynamicIslandLoadBalance": true,
         "dynamicIslandSpacingHorizontal": 48,
         "dynamicIslandSpacingVertical": 100,
+        "enable": true,
         "enableBrightnessScroll": true,
         "enableVolumeScroll": true,
         "expressiveColorTheme": "surface",
@@ -2001,7 +2051,7 @@
             "dropShadow": false,
             "enable": true,
             "hoverExpandDelayMs": 600,
-            "integratedOverview": true,
+            "integratedOverview": false,
             "integratedPopups": true,
             "integratedSessionMenu": true,
             "integratedWallpaperBrowser": true,
@@ -2061,7 +2111,7 @@
                 {
                     "centered": false,
                     "id": "workspaces",
-                    "visible": true
+                    "visible": false
                 },
                 {
                     "centered": false,
@@ -2083,7 +2133,7 @@
                 {
                     "centered": false,
                     "id": "system_tray",
-                    "visible": true
+                    "visible": false
                 },
                 {
                     "centered": false,
@@ -2208,7 +2258,7 @@
             "width": 44
         },
         "sports": {
-            "activeGameId": "401882867",
+            "activeGameId": "401882698",
             "apiEnabled": true,
             "cardAnimation": true,
             "colorMode": "primary",
@@ -2460,10 +2510,10 @@
         "enable": true,
         "openFloating": true
     },
-    "configVersion": 34,
+    "configVersion": 35,
     "conflictKiller": {
         "autoKillNotificationDaemons": false,
-        "autoKillTrays": false
+        "autoKillTrays": true
     },
     "contextMenu": {
         "customEntries": [],
@@ -2952,6 +3002,14 @@
         "enable": true,
         "openFloating": true
     },
+    "fileManagerApp": {
+        "enable": true,
+        "openFloating": true
+    },
+    "galleryApp": {
+        "enable": true,
+        "openFloating": true
+    },
     "hacks": {
         "arbitraryRaceConditionDelay": 20
     },
@@ -3007,7 +3065,14 @@
     },
     "hyprland": {
         "advancedSettings": false,
-        "defaultHyprlandLayout": "default"
+        "defaultHyprlandLayout": "default",
+        "layout": {
+            "scrolling": {
+                "workspace": {
+                    "columnIcons": "none"
+                }
+            }
+        }
     },
     "idle": {
         "extendMinutes": 15,
@@ -3146,6 +3211,9 @@
         },
         "usage": {
             "enable": true
+        },
+        "vitals": {
+            "enable": false
         },
         "voice": {
             "enable": true
@@ -3344,7 +3412,7 @@
         },
         "night": {
             "automatic": true,
-            "colorTemperature": 3825,
+            "colorTemperature": 4338,
             "from": "19:00",
             "persistManual": "always",
             "to": "06:30"
@@ -3510,10 +3578,10 @@
         "zoomPercent": 100
     },
     "oledSaver": {
-        "antiBurnIn": false,
+        "antiBurnIn": true,
         "clockStyle": "widgets",
         "cursorHideDelay": 5,
-        "enable": false,
+        "enable": true,
         "lockTimeout": 10
     },
     "osd": {
@@ -3567,11 +3635,9 @@
     "overlay": {
         "buttons": [
             "crosshair",
-            "recorder",
-            "media",
             "volumeMixer",
-            "resources",
             "discordVoice",
+            "resources",
             "perfMonitor"
         ],
         "clickthroughOpacity": 0.8,
@@ -4131,7 +4197,7 @@
         "pomodoro": false,
         "screenshot": true,
         "session": false,
-        "theme": "freedesktop",
+        "theme": "ocean",
         "timer": true,
         "volume": 100,
         "volumeChange": true
@@ -4346,6 +4412,16 @@
         "avatarColor": "primary",
         "avatarShape": "Cookie9Sided",
         "imageStyle": "custom"
+    },
+    "vitals": {
+        "assistant": {
+            "enable": false
+        },
+        "bedtime": {
+            "enable": true
+        },
+        "retentionDays": 0,
+        "stepsFrom": "auto"
     },
     "vpn": {
         "autoConnect": false,
