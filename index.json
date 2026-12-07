@@ -15,6 +15,20 @@
             "screenshots": [
                 "presets/olive/screenshots/1-00801486.png"
             ]
+        },
+        {
+            "id": "nokia",
+            "name": "Nokia",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/nokia",
+            "updatedAt": "2026-12-07T12:05:38Z",
+            "wallpaper": "presets/nokia/wallpaper.jpg",
+            "banner": "presets/nokia/banner.jpg",
+            "screenshots": [
+                "presets/nokia/screenshots/1-4792da10.png"
+            ]
         }
     ]
 }
