@@ -5,7 +5,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 ## Available Presets
 
 - **Olive** (`olive`, v1.0.6)
-- **Nokia** (`nokia`, v1.0.0)
+- **Nokia** (`nokia`, v1.0.1)
 
 ## How to Install
 

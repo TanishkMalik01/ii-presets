@@ -156,11 +156,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "media_lyrics",
                 "x": 750,
-                "y": 120,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 120
             },
             {
                 "id": "widget_media_halo_1796642545023",
@@ -177,11 +177,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "media_halo",
                 "x": 930,
-                "y": 370,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 370
             },
             {
                 "id": "widget_clock_cookie_1796644606919",
@@ -198,11 +198,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "clock_cookie",
                 "x": 1620,
-                "y": 50,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 50
             },
             {
                 "id": "widget_bluetooth_earbuds_stem_1796644896432",
@@ -219,11 +219,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "bluetooth_earbuds_stem",
                 "x": 60,
-                "y": 810,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 810
             },
             {
                 "id": "widget_shelf_1x1_1796644923725",
@@ -240,11 +240,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "shelf_1x1",
                 "x": 60,
-                "y": 520,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 520
             },
             {
                 "id": "widget_github_contributions_2x1_1796644938162",
@@ -261,32 +261,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "github_contributions_2x1",
                 "x": 350,
-                "y": 810,
-                "refWidth": 1920,
-                "refHeight": 1080
-            },
-            {
-                "id": "widget_easy_effects_pill_1796644963312",
-                "lockBehavior": "hide",
-                "monitors": [
-                    "eDP-1"
-                ],
-                "placementStrategy": "free",
-                "positions": {
-                    "eDP-1": {
-                        "x": 30,
-                        "y": 60,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "widgetId": "easy_effects_pill",
-                "x": 30,
-                "y": 60,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 810
             },
             {
                 "id": "widget_resource_tiles_1796644984006",
@@ -303,11 +282,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "resource_tiles",
                 "x": 321.20000000000005,
-                "y": 592,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 592
             },
             {
                 "id": "widget_wellbeing_screen_ring_1796645055735",
@@ -324,11 +303,11 @@
                         "refHeight": 1080
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "wellbeing_screen_ring",
                 "x": 1670,
-                "y": 840,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 840
             }
         ],
         "animateWallpaperChanges": true,
@@ -449,7 +428,7 @@
         "wallpaperAnimation": "pixelate",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "",
-        "wallpaperPath": "$HOME/Pictures/Wallpapers/ASCII-hands.jpg",
+        "wallpaperPath": "$HOME/.config/illogical-impulse/presets/Nokia.jpg",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -2033,7 +2012,7 @@
                 "enable": true
             }
         },
-        "barBackgroundStyle": 1,
+        "barBackgroundStyle": 0,
         "barGroupStyle": 0,
         "battery": {
             "colorByPowerProfile": true,
@@ -2127,7 +2106,7 @@
             "askpassTerminalStyle": "pill",
             "autoHide": false,
             "auxiliaryBubble": true,
-            "centerInBar": false,
+            "centerInBar": true,
             "clickToExpand": false,
             "disableAiStatus": false,
             "disableAlarm": false,
@@ -2172,13 +2151,13 @@
             "dropShadow": false,
             "enable": false,
             "hoverExpandDelayMs": 600,
-            "integratedOverview": false,
+            "integratedOverview": true,
             "integratedPopups": true,
             "integratedSessionMenu": true,
             "integratedWallpaperBrowser": true,
             "onlyShowOnSingleMonitor": false,
             "pinMediaBubble": true,
-            "shape": "island",
+            "shape": "notch",
             "singleMonitorName": "",
             "wallpaperBrowserStyle": "row"
         },
@@ -2206,13 +2185,7 @@
             "uppercaseLayout": false
         },
         "layouts": {
-            "center": [
-                {
-                    "centered": false,
-                    "id": "clock",
-                    "visible": true
-                }
-            ],
+            "center": [],
             "left": [
                 {
                     "centered": false,
@@ -2227,7 +2200,7 @@
                 {
                     "centered": false,
                     "id": "workspaces",
-                    "visible": true
+                    "visible": false
                 },
                 {
                     "centered": false,
@@ -4106,7 +4079,7 @@
             "textFadeIn": true,
             "thinkingDefault": ""
         },
-        "bannerImage": "$HOME/.config/illogical-impulse/presets/Olive_banner.jpg",
+        "bannerImage": "$HOME/.config/illogical-impulse/presets/Nokia_banner.jpg",
         "booru": {
             "allowNsfw": false,
             "defaultProvider": "yandere",
