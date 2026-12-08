@@ -213,27 +213,6 @@
                 "widgetId": "wellbeing_screen_ring",
                 "x": 1680,
                 "y": 790
-            },
-            {
-                "id": "widget_resource_fill_cards_1796736026632",
-                "lockBehavior": "hide",
-                "monitors": [
-                    "eDP-1"
-                ],
-                "placementStrategy": "free",
-                "positions": {
-                    "eDP-1": {
-                        "x": 20,
-                        "y": 840,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "widgetId": "resource_fill_cards",
-                "x": 20,
-                "y": 840,
-                "refWidth": 1920,
-                "refHeight": 1080
             }
         ],
         "animateWallpaperChanges": true,
@@ -356,7 +335,7 @@
         "wallpaperAnimation": "pixelate",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "",
-        "wallpaperPath": "$HOME/Pictures/dotfiles-wallpapers/WhatsApp Image 2026-04-14 at 6.14.00 PM(1).jpeg",
+        "wallpaperPath": "$HOME/.config/illogical-impulse/presets/Batman.jpeg",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -2122,7 +2101,7 @@
                 {
                     "centered": false,
                     "id": "music_player",
-                    "visible": true
+                    "visible": false
                 },
                 {
                     "centered": false,
@@ -2134,12 +2113,12 @@
                 {
                     "centered": false,
                     "id": "privacy_pill",
-                    "visible": false
+                    "visible": true
                 },
                 {
                     "centered": false,
                     "id": "workspaces",
-                    "visible": false
+                    "visible": true
                 },
                 {
                     "centered": false,
@@ -4023,7 +4002,7 @@
             "textFadeIn": true,
             "thinkingDefault": ""
         },
-        "bannerImage": "$HOME/.config/illogical-impulse/presets/Nokia_banner.jpg",
+        "bannerImage": "$HOME/.config/illogical-impulse/presets/Batman_banner.jpg",
         "booru": {
             "allowNsfw": false,
             "defaultProvider": "yandere",
