@@ -6,7 +6,9 @@
     "version": "1.0.0",
     "configVersion": 35,
     "config": "config.json",
-    "screenshots": [],
+    "screenshots": [
+        "screenshots/1-c5f76e51.png"
+    ],
     "changelog": [
         {
             "version": "1.0.0",

@@ -37,9 +37,12 @@
             "version": "1.0.0",
             "configVersion": 35,
             "path": "presets/batman",
-            "updatedAt": "2026-12-08T13:21:06Z",
+            "updatedAt": "2026-12-08T13:21:34Z",
             "wallpaper": "presets/batman/wallpaper.jpeg",
-            "banner": "presets/batman/banner.jpg"
+            "banner": "presets/batman/banner.jpg",
+            "screenshots": [
+                "presets/batman/screenshots/1-c5f76e51.png"
+            ]
         }
     ]
 }
