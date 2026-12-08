@@ -29,6 +29,17 @@
             "screenshots": [
                 "presets/nokia/screenshots/1-4792da10.png"
             ]
+        },
+        {
+            "id": "batman",
+            "name": "Batman",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/batman",
+            "updatedAt": "2026-12-08T13:21:06Z",
+            "wallpaper": "presets/batman/wallpaper.jpeg",
+            "banner": "presets/batman/banner.jpg"
         }
     ]
 }

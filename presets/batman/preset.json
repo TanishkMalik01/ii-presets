@@ -1,0 +1,19 @@
+{
+    "schema": 1,
+    "name": "Batman",
+    "author": "TanishkMalik01",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 35,
+    "config": "config.json",
+    "screenshots": [],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-08",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.jpeg",
+    "banner": "banner.jpg"
+}
