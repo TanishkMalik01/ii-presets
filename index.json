@@ -34,10 +34,10 @@
             "id": "batman",
             "name": "Batman",
             "description": "",
-            "version": "1.0.1",
+            "version": "1.0.2",
             "configVersion": 35,
             "path": "presets/batman",
-            "updatedAt": "2026-12-08T18:11:42Z",
+            "updatedAt": "2026-12-12T11:01:51Z",
             "wallpaper": "presets/batman/wallpaper.jpeg",
             "banner": "presets/batman/banner.jpg",
             "screenshots": [
