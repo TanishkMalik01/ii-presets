@@ -1,0 +1,21 @@
+{
+    "schema": 1,
+    "name": "dark",
+    "author": "TanishkMalik01",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 35,
+    "config": "config.json",
+    "screenshots": [
+        "screenshots/1-a710ab00.png"
+    ],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-17",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.jpg",
+    "banner": "banner.jpg"
+}

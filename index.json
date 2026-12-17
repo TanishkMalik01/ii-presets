@@ -43,6 +43,20 @@
             "screenshots": [
                 "presets/batman/screenshots/1-c5f76e51.png"
             ]
+        },
+        {
+            "id": "dark",
+            "name": "dark",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/dark",
+            "updatedAt": "2026-12-17T16:41:30Z",
+            "wallpaper": "presets/dark/wallpaper.jpg",
+            "banner": "presets/dark/banner.jpg",
+            "screenshots": [
+                "presets/dark/screenshots/1-a710ab00.png"
+            ]
         }
     ]
 }
