@@ -66,6 +66,16 @@
             "shapeMask": "Circle"
         },
         "ignoreAlpha": 0.45,
+        "liquidGlass": {
+            "applyToShellApps": true,
+            "depth": 0,
+            "dispersion": 0,
+            "enable": false,
+            "frost": 2,
+            "refraction": 0,
+            "splay": 0,
+            "windowClasses": []
+        },
         "openrgb": {
             "applyOnStartup": true,
             "devices": [],
@@ -89,7 +99,7 @@
                     "tertiary": ""
                 }
             },
-            "type": "scheme-auto"
+            "type": "nothing_os"
         },
         "qrDecoration": true,
         "qrStyle": "blob",
@@ -147,10 +157,11 @@
                 "monitors": [
                     "eDP-1"
                 ],
+                "pinned": true,
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 750,
+                        "x": 740,
                         "y": 120,
                         "refWidth": 1920,
                         "refHeight": 1080
@@ -159,7 +170,7 @@
                 "refHeight": 1080,
                 "refWidth": 1920,
                 "widgetId": "media_lyrics",
-                "x": 750,
+                "x": 740,
                 "y": 120
             },
             {
@@ -224,69 +235,6 @@
                 "widgetId": "bluetooth_earbuds_stem",
                 "x": 60,
                 "y": 810
-            },
-            {
-                "id": "widget_shelf_1x1_1796644923725",
-                "lockBehavior": "hide",
-                "monitors": [
-                    "eDP-1"
-                ],
-                "placementStrategy": "free",
-                "positions": {
-                    "eDP-1": {
-                        "x": 60,
-                        "y": 520,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "shelf_1x1",
-                "x": 60,
-                "y": 520
-            },
-            {
-                "id": "widget_github_contributions_2x1_1796644938162",
-                "lockBehavior": "hide",
-                "monitors": [
-                    "eDP-1"
-                ],
-                "placementStrategy": "free",
-                "positions": {
-                    "eDP-1": {
-                        "x": 350,
-                        "y": 810,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "github_contributions_2x1",
-                "x": 350,
-                "y": 810
-            },
-            {
-                "id": "widget_resource_tiles_1796644984006",
-                "lockBehavior": "hide",
-                "monitors": [
-                    "eDP-1"
-                ],
-                "placementStrategy": "free",
-                "positions": {
-                    "eDP-1": {
-                        "x": 321.20000000000005,
-                        "y": 592,
-                        "refWidth": 1920,
-                        "refHeight": 1080
-                    }
-                },
-                "refHeight": 1080,
-                "refWidth": 1920,
-                "widgetId": "resource_tiles",
-                "x": 321.20000000000005,
-                "y": 592
             },
             {
                 "id": "widget_wellbeing_screen_ring_1796645055735",
@@ -375,6 +323,7 @@
             "kineticFisheye": true,
             "kineticLyrics": true,
             "lyricsOffsetMs": 0,
+            "lyricsTranslationLanguage": "",
             "musicVideo": {
                 "dimBackground": true,
                 "dimOpacity": 60,
@@ -413,6 +362,8 @@
             "height": 1080,
             "width": 1920
         },
+        "sandTransitionDuration": 3600,
+        "sandTransitionQuality": "auto",
         "scaleLargeWallpapers": false,
         "upscaylModel": "upscayl-standard-4x",
         "upscaylPrompt": true,
@@ -2127,7 +2078,7 @@
             "disableMedia": false,
             "disableMode": false,
             "disableNotification": false,
-            "disableOsd": false,
+            "disableOsd": true,
             "disablePhoneCall": false,
             "disablePhoneLink": false,
             "disablePhoneLive": false,
@@ -2190,7 +2141,7 @@
                 {
                     "centered": false,
                     "id": "policies_panel_button",
-                    "visible": true
+                    "visible": false
                 },
                 {
                     "centered": false,
@@ -2347,7 +2298,7 @@
             "width": 44
         },
         "sports": {
-            "activeGameId": "401882778",
+            "activeGameId": "401882771",
             "apiEnabled": true,
             "cardAnimation": true,
             "colorMode": "primary",
@@ -3301,6 +3252,9 @@
         "usage": {
             "enable": true
         },
+        "usb": {
+            "enable": true
+        },
         "vitals": {
             "enable": false
         },
@@ -3512,6 +3466,7 @@
         "boardLight": "#f7f6f2",
         "boardPattern": "grid",
         "enable": true,
+        "hideInkOnClose": false,
         "mouseSmoothing": 60,
         "nativeCursor": false,
         "sheetMode": "workspace"
