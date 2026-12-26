@@ -8,9 +8,13 @@
         "filemanager": "",
         "gallery": "",
         "modes": "",
+        "monitor": "",
+        "music": "",
         "notes": "",
+        "programs": "",
         "texteditor": "",
         "usage": "",
+        "video": "",
         "vitals": "",
         "weather": ""
     },
@@ -87,6 +91,7 @@
             "applyToShellApps": true,
             "depth": 0,
             "dispersion": 0,
+            "edgeLight": 0.5,
             "enable": false,
             "frost": 2,
             "refraction": 0,
@@ -101,7 +106,7 @@
             "interpolationSteps": 100
         },
         "palette": {
-            "accentColor": "",
+            "accentColor": "#655d54",
             "overrides": {
                 "dark": {
                     "primary": "",
@@ -174,8 +179,8 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 30,
-                        "y": 140,
+                        "x": 70,
+                        "y": 10,
                         "refWidth": 1920,
                         "refHeight": 1080
                     }
@@ -183,8 +188,8 @@
                 "refHeight": 1080,
                 "refWidth": 1920,
                 "widgetId": "media_android",
-                "x": 30,
-                "y": 140
+                "x": 70,
+                "y": 10
             },
             {
                 "id": "widget_bluetooth_battery_1791300796660",
@@ -192,19 +197,19 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "refHeight": 1080,
-                        "refWidth": 1920,
                         "scale": 1,
-                        "x": 30,
-                        "y": 670
+                        "x": 70,
+                        "y": 390,
+                        "refWidth": 1920,
+                        "refHeight": 1080
                     }
                 },
                 "refHeight": 1080,
                 "refWidth": 1920,
                 "scale": 1,
                 "widgetId": "bluetooth_battery",
-                "x": 30,
-                "y": 670
+                "x": 70,
+                "y": 390
             },
             {
                 "id": "widget_clock_ios_tall_1791301153949",
@@ -230,19 +235,19 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "refHeight": 1080,
-                        "refWidth": 1920,
                         "scale": 1,
-                        "x": 280,
-                        "y": 670
+                        "x": 70,
+                        "y": 680,
+                        "refWidth": 1920,
+                        "refHeight": 1080
                     }
                 },
                 "refHeight": 1080,
                 "refWidth": 1920,
                 "scale": 1,
                 "widgetId": "clock_california",
-                "x": 280,
-                "y": 670
+                "x": 70,
+                "y": 680
             },
             {
                 "id": "widget_water_reminder_1791301945518",
@@ -250,11 +255,11 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
+                        "refHeight": 1080,
+                        "refWidth": 1920,
                         "scale": 1,
                         "x": 1650,
-                        "y": 130,
-                        "refWidth": 1920,
-                        "refHeight": 1080
+                        "y": 130
                     }
                 },
                 "refHeight": 1080,
@@ -270,17 +275,19 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
+                        "scale": 1,
                         "x": 1650,
-                        "y": 680,
+                        "y": 600,
                         "refWidth": 1920,
                         "refHeight": 1080
                     }
                 },
                 "refHeight": 1080,
                 "refWidth": 1920,
+                "scale": 1,
                 "widgetId": "calendar_agenda",
                 "x": 1650,
-                "y": 680
+                "y": 600
             }
         ],
         "animateWallpaperChanges": true,
@@ -407,7 +414,7 @@
         "wallpaperAnimation": "pixelate",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "3537766959",
-        "wallpaperPath": "$HOME/Pictures/dotfiles-wallpapers/sunset-scenery-minimalist.jpg",
+        "wallpaperPath": "$HOME/.config/illogical-impulse/presets/dark.jpg",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -653,6 +660,24 @@
                 "x": 200,
                 "y": 200
             },
+            "calendar_neural": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showEvents": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "calendar_neural_square": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showEvents": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "calendar_next_event": {
                 "enable": false,
                 "expressiveColors": false,
@@ -883,6 +908,26 @@
                 "enable": false,
                 "monochrome": false,
                 "placementStrategy": "free",
+                "x": 200,
+                "y": 200
+            },
+            "clock_neural": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDate": true,
+                "showSeconds": false,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_neural_tall": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDate": true,
+                "showSeconds": false,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
                 "x": 200,
                 "y": 200
             },
@@ -1205,6 +1250,46 @@
                 "colorVariant": "surface",
                 "enable": false,
                 "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayerChip": true,
+                "showTimes": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural_fade": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural_square": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayerChip": true,
+                "showTimes": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural_tall": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayerChip": true,
+                "showTimes": true,
+                "useSchemeBackground": false,
                 "widgetSize": 100,
                 "x": 200,
                 "y": 200
@@ -1835,6 +1920,24 @@
                 "x": 200,
                 "y": 200
             },
+            "weather_neural": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showCity": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_neural_square": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showCity": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "weather_pattern": {
                 "enable": false,
                 "placementStrategy": "free",
@@ -1980,6 +2083,12 @@
             "visualization": "resource"
         },
         "amoledBackground": false,
+        "audioVisualizer": {
+            "hideWhenIdle": false,
+            "lengthPx": 136,
+            "neuralVariant": "bars",
+            "sensitivity": 100
+        },
         "autoHide": {
             "enable": false,
             "hoverDelay": 0,
@@ -2006,7 +2115,8 @@
         "bluetooth": {
             "colorMode": "primary",
             "sculptShowName": true,
-            "sculptVariant": "card"
+            "sculptVariant": "card",
+            "showName": false
         },
         "bluetoothDevicesLayout": "expressive",
         "borderless": false,
@@ -2029,6 +2139,7 @@
         "cornerStyle": 0,
         "dashboardButton": {
             "colorMode": "secondary",
+            "iconSpacing": 8,
             "orbVariant": "filled",
             "sculptVariant": "cluster",
             "showAlarms": true,
@@ -2085,6 +2196,11 @@
             "askpassTerminalStyle": "pill",
             "autoHide": false,
             "auxiliaryBubble": true,
+            "bubbleLiquidity": 100,
+            "bubbleNews": true,
+            "bubbleStackFan": true,
+            "bubbleStackSize": 4,
+            "bubbleStyle": "classic",
             "centerInBar": false,
             "clickToExpand": false,
             "disableAiStatus": false,
@@ -2098,6 +2214,7 @@
             "disableDiscordVoice": false,
             "disableEarbuds": false,
             "disableEasyEffects": true,
+            "disableEvent": false,
             "disableFingerprint": false,
             "disableHealth": false,
             "disableKdeConnectInLocalSend": false,
@@ -2138,6 +2255,7 @@
             "pinMediaBubble": true,
             "shape": "notch",
             "singleMonitorName": "",
+            "timerAtHand": false,
             "wallpaperBrowserStyle": "row"
         },
         "indicators": {
@@ -2248,7 +2366,9 @@
             "unit": "bytes"
         },
         "notificationButton": {
-            "colorMode": "secondaryContainer"
+            "colorMode": "secondaryContainer",
+            "recentCount": 3,
+            "recentIcons": false
         },
         "onlyShowOnSingleMonitor": false,
         "passwordManager": {
@@ -2386,6 +2506,7 @@
         "styles": {
             "activeWindow": "expressive",
             "aiPlanUsage": "expressive",
+            "audioVisualizer": "neural",
             "battery": "default",
             "bluetooth": "default",
             "clock": "default",
@@ -2464,6 +2585,7 @@
             "sculptVariant": "poster",
             "tesseraVariant": "paired"
         },
+        "widgetSpacing": 8,
         "workspaces": {
             "activeIndicatorOpacity": 100,
             "activeIndicatorShape": "Cookie9Sided",
@@ -2537,10 +2659,12 @@
         },
         "locale": "en-GB",
         "timetable": {
+            "bedtimeBand": {
+                "enable": true
+            },
             "birthdays": {
                 "enable": false
             },
-            "defaultCalendar": "pedrolucasmunizpessoa@gmail.com",
             "googleColors": {
                 "enable": true,
                 "refreshHours": 6
@@ -2577,7 +2701,6 @@
             },
             "proximityColorGradient": false,
             "sportsEvents": true,
-            "subscriptions": [],
             "upcomingHorizonDays": 14
         }
     },
@@ -2589,7 +2712,7 @@
         "enable": true,
         "openFloating": true
     },
-    "configVersion": 35,
+    "configVersion": 36,
     "conflictKiller": {
         "autoKillNotificationDaemons": false,
         "autoKillTrays": false
@@ -2638,12 +2761,20 @@
         "dimInactiveIcons": false,
         "dockRadius": -1,
         "dockStyle": "full_width_concave",
+        "edgeShadow": false,
         "enable": false,
         "enableAppGroups": true,
         "enableAppTooltip": false,
         "enableMagnification": true,
         "enablePreview": true,
         "enableShapeMask": true,
+        "glass": {
+            "iconPlates": true,
+            "icons": true,
+            "tint": 0.3,
+            "widgets": true
+        },
+        "gradientBlur": false,
         "height": 60,
         "hideOnEmptyWorkspace": false,
         "hoverRegionHeight": 2,
@@ -2668,18 +2799,39 @@
         "onlyShowOnSingleMonitor": true,
         "pinnedOnStartup": false,
         "position": "auto",
+        "revealCascade": true,
         "runningIndicatorLength": 10,
         "runningIndicatorMaxVisible": 5,
         "runningIndicatorNeutralColor": false,
         "runningIndicatorScaleWithDock": true,
         "runningIndicatorStyle": "dot",
         "runningIndicatorThickness": 3,
+        "scrollCyclesWindows": true,
         "shapeMask": "Circle",
         "showDividers": false,
         "showNotificationBadges": false,
         "showOnlyOnFocusedMonitor": true,
         "smartGrouping": false,
-        "widgetRadius": 8
+        "squareWidgetBackgrounds": true,
+        "weatherSquare": false,
+        "weatherStyle": "now",
+        "widgetColors": {
+            "backgroundOpacity": 1,
+            "overrides": [],
+            "scheme": ""
+        },
+        "widgetRadius": 8,
+        "widgetShapes": {
+            "livePreview": "",
+            "media": "",
+            "phone": "",
+            "pin": "",
+            "sports": "",
+            "stack": "",
+            "tasks": "",
+            "trash": "",
+            "weather": ""
+        }
     },
     "dockToPanel": {
         "alignToWorkspace": false,
@@ -2879,6 +3031,9 @@
             "easyEffects": {
                 "enable": false,
                 "side": "right"
+            },
+            "event": {
+                "enable": true
             },
             "fingerprint": {
                 "enable": true
@@ -3278,6 +3433,14 @@
         "wallpaper": {
             "enable": true
         },
+        "web": {
+            "enable": false,
+            "mode": "local",
+            "name": "",
+            "port": 47211,
+            "setupPort": 47212,
+            "unlock": false
+        },
         "wol": {
             "enable": true
         }
@@ -3341,84 +3504,34 @@
         "touchpadGestures": {
             "bindings": [
                 {
-                    "action": "mediaPlayPause",
-                    "arg": "",
+                    "action": "move",
                     "direction": "swipe",
                     "fingers": 4,
-                    "kind": "shell",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "hyprland"
                 },
                 {
                     "action": "float",
-                    "arg": "",
                     "direction": "pinch",
                     "fingers": 4,
-                    "kind": "hyprland",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "hyprland"
                 },
                 {
                     "action": "workspace",
-                    "arg": "",
                     "direction": "horizontal",
                     "fingers": 3,
-                    "kind": "hyprland",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "hyprland"
                 },
                 {
                     "action": "scratchpadUp",
-                    "arg": "",
                     "direction": "up",
                     "fingers": 3,
-                    "kind": "lua",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "lua"
                 },
                 {
                     "action": "scratchpadDown",
-                    "arg": "",
                     "direction": "down",
                     "fingers": 3,
-                    "kind": "lua",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
-                },
-                {
-                    "action": "usage",
-                    "arg": "",
-                    "direction": "pinchout",
-                    "fingers": 3,
-                    "kind": "shell",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
-                },
-                {
-                    "action": "overview",
-                    "arg": "",
-                    "direction": "up",
-                    "fingers": 4,
-                    "kind": "tracked",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
-                },
-                {
-                    "action": "overview",
-                    "arg": "",
-                    "direction": "left",
-                    "fingers": 3,
-                    "kind": "shell",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "lua"
                 }
             ],
             "enable": true,
@@ -3432,9 +3545,9 @@
             "defaultTargetLanguage": "auto",
             "engine": "auto",
             "sourceLanguage": "auto",
-            "targetLanguage": "hi"
+            "targetLanguage": "auto"
         },
-        "ui": "auto"
+        "ui": "en_US"
     },
     "launcher": {
         "pinnedApps": [
@@ -3610,6 +3723,15 @@
         "videoResolution": "best",
         "writeThumbnail": false
     },
+    "monitorApp": {
+        "enable": true,
+        "history": true,
+        "openFloating": true
+    },
+    "musicApp": {
+        "enable": true,
+        "openFloating": true
+    },
     "musicRecognition": {
         "interval": 4,
         "timeout": 16
@@ -3626,6 +3748,14 @@
     },
     "notifications": {
         "autoDndFullscreen": true,
+        "importance": {
+            "dndBypassApps": [],
+            "enable": true,
+            "generalApps": [],
+            "logClassification": false,
+            "priorityApps": [],
+            "silentApps": []
+        },
         "monitor": {
             "enable": false,
             "name": ""
@@ -3902,6 +4032,10 @@
         "wallpapers": 0,
         "weeb": 0
     },
+    "programsApp": {
+        "enable": true,
+        "openFloating": true
+    },
     "regionSelector": {
         "annotation": {
             "badgeStartNumber": 1,
@@ -4046,7 +4180,7 @@
             "textFadeIn": false,
             "thinkingDefault": ""
         },
-        "bannerImage": "$HOME/.config/illogical-impulse/presets/Batman_banner.jpg",
+        "bannerImage": "$HOME/.config/illogical-impulse/presets/dark_banner.jpg",
         "booru": {
             "allowNsfw": false,
             "defaultProvider": "yandere",
@@ -4557,6 +4691,10 @@
         "avatarColor": "primary",
         "avatarShape": "Cookie9Sided",
         "imageStyle": "custom"
+    },
+    "videoApp": {
+        "enable": true,
+        "openFloating": true
     },
     "vitals": {
         "assistant": {

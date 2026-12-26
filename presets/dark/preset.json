@@ -3,13 +3,18 @@
     "name": "dark",
     "author": "TanishkMalik01",
     "description": "",
-    "version": "1.0.0",
-    "configVersion": 35,
+    "version": "1.0.1",
+    "configVersion": 36,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-a710ab00.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-26",
+            "notes": "patch"
+        },
         {
             "version": "1.0.0",
             "date": "2026-12-17",

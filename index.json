@@ -48,10 +48,10 @@
             "id": "dark",
             "name": "dark",
             "description": "",
-            "version": "1.0.0",
-            "configVersion": 35,
+            "version": "1.0.1",
+            "configVersion": 36,
             "path": "presets/dark",
-            "updatedAt": "2026-12-17T16:41:30Z",
+            "updatedAt": "2026-12-26T06:10:23Z",
             "wallpaper": "presets/dark/wallpaper.jpg",
             "banner": "presets/dark/banner.jpg",
             "screenshots": [
