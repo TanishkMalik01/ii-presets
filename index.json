@@ -6,10 +6,10 @@
             "id": "olive",
             "name": "Olive",
             "description": "",
-            "version": "1.0.6",
-            "configVersion": 35,
+            "version": "1.0.7",
+            "configVersion": 36,
             "path": "presets/olive",
-            "updatedAt": "2026-12-03T04:46:09Z",
+            "updatedAt": "2026-12-28T15:40:00Z",
             "wallpaper": "presets/olive/wallpaper.jpg",
             "banner": "presets/olive/banner.jpg",
             "screenshots": [

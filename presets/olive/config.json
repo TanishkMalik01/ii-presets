@@ -1,9 +1,29 @@
 {
+    "appIcons": {
+        "calculator": "",
+        "calendar": "",
+        "clock": "",
+        "easyEffects": "",
+        "email": "",
+        "filemanager": "",
+        "gallery": "",
+        "modes": "",
+        "monitor": "",
+        "music": "",
+        "notes": "",
+        "programs": "",
+        "texteditor": "",
+        "usage": "",
+        "video": "",
+        "vitals": "",
+        "weather": ""
+    },
     "appearance": {
         "animationMultiplier": 0.9,
         "appLaunchAnimation": {
             "curve": "iiAppOpen",
             "enable": true,
+            "managed": true,
             "slideDirection": "auto",
             "speed": 3.2,
             "startPercent": 15,
@@ -33,6 +53,7 @@
         "borderColorType": "primary",
         "borderWidth": 1,
         "borderless": true,
+        "bordersManaged": true,
         "colorfulScrollbar": true,
         "customColorSchemes": [],
         "defaultBorderRadius": 18,
@@ -66,6 +87,17 @@
             "shapeMask": "Circle"
         },
         "ignoreAlpha": 0.45,
+        "liquidGlass": {
+            "applyToShellApps": true,
+            "depth": 0,
+            "dispersion": 0,
+            "edgeLight": 0.5,
+            "enable": false,
+            "frost": 2,
+            "refraction": 0,
+            "splay": 0,
+            "windowClasses": []
+        },
         "openrgb": {
             "applyOnStartup": true,
             "devices": [],
@@ -147,11 +179,11 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
+                        "refHeight": 1080,
+                        "refWidth": 1920,
                         "scale": 1.05,
                         "x": 136.5,
-                        "y": 624,
-                        "refWidth": 1920,
-                        "refHeight": 1080
+                        "y": 624
                     }
                 },
                 "refHeight": 1080,
@@ -167,10 +199,10 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 1410,
-                        "y": 830,
+                        "refHeight": 1080,
                         "refWidth": 1920,
-                        "refHeight": 1080
+                        "x": 1410,
+                        "y": 830
                     }
                 },
                 "refHeight": 1080,
@@ -185,10 +217,10 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 124.19999999999999,
-                        "y": 880,
+                        "refHeight": 1080,
                         "refWidth": 1920,
-                        "refHeight": 1080
+                        "x": 124.19999999999999,
+                        "y": 880
                     }
                 },
                 "refHeight": 1080,
@@ -206,17 +238,17 @@
                 "placementStrategy": "free",
                 "positions": {
                     "eDP-1": {
-                        "x": 124.19999999999999,
-                        "y": 368,
+                        "refHeight": 1080,
                         "refWidth": 1920,
-                        "refHeight": 1080
+                        "x": 124.19999999999999,
+                        "y": 368
                     }
                 },
+                "refHeight": 1080,
+                "refWidth": 1920,
                 "widgetId": "mobile_battery",
                 "x": 124.19999999999999,
-                "y": 368,
-                "refWidth": 1920,
-                "refHeight": 1080
+                "y": 368
             }
         ],
         "animateWallpaperChanges": true,
@@ -230,6 +262,8 @@
             "autoArrange": false,
             "avoidPanels": true,
             "flow": "columns",
+            "folderArt": "fileManager",
+            "folderPreviews": false,
             "groupColor": "auto",
             "groupColumns": 3,
             "groupIconMask": "auto",
@@ -246,6 +280,7 @@
             "margin": 12,
             "notificationBadges": true,
             "origin": "topLeft",
+            "outlineFolderSymbols": false,
             "runningBadges": true,
             "shelf": false,
             "sortBy": "name",
@@ -284,6 +319,7 @@
             "kineticFisheye": false,
             "kineticLyrics": true,
             "lyricsOffsetMs": 0,
+            "lyricsTranslationLanguage": "",
             "musicVideo": {
                 "dimBackground": true,
                 "dimOpacity": 60,
@@ -322,6 +358,8 @@
             "height": 1080,
             "width": 1920
         },
+        "sandTransitionDuration": 3600,
+        "sandTransitionQuality": "auto",
         "scaleLargeWallpapers": false,
         "upscaylModel": "upscayl-standard-4x",
         "upscaylPrompt": true,
@@ -329,7 +367,7 @@
         "useSeparateLightModeWallpaper": false,
         "useSeparateLockscreenWallpaper": false,
         "useWallpaperEngine": false,
-        "videoBackend": "mpvpaper",
+        "videoBackend": "shell",
         "videoDownscale": true,
         "videoFrameTimes": [],
         "videoPauseOnLock": true,
@@ -337,7 +375,7 @@
         "wallpaperAnimation": "pixelate",
         "wallpaperEngineAssetsPath": "",
         "wallpaperEngineId": "",
-        "wallpaperPath": "$HOME/Pictures/Wallpapers/Skull.jpg",
+        "wallpaperPath": "$HOME/Pictures/Wallpapers/cat_girl.jpg",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -583,6 +621,24 @@
                 "x": 200,
                 "y": 200
             },
+            "calendar_neural": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showEvents": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "calendar_neural_square": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showEvents": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "calendar_next_event": {
                 "enable": false,
                 "expressiveColors": false,
@@ -813,6 +869,26 @@
                 "enable": false,
                 "monochrome": false,
                 "placementStrategy": "free",
+                "x": 200,
+                "y": 200
+            },
+            "clock_neural": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDate": true,
+                "showSeconds": false,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "clock_neural_tall": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showDate": true,
+                "showSeconds": false,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
                 "x": 200,
                 "y": 200
             },
@@ -1127,6 +1203,54 @@
                 "morphArt": true,
                 "placementStrategy": "free",
                 "wavyRing": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_lyrics": {
+                "colorVariant": "primary",
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayerChip": true,
+                "showTimes": true,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural_fade": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural_square": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayerChip": true,
+                "showTimes": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "media_neural_tall": {
+                "dynamicAlbumColors": false,
+                "enable": false,
+                "placementStrategy": "free",
+                "showPlayerChip": true,
+                "showTimes": true,
+                "useSchemeBackground": false,
                 "widgetSize": 100,
                 "x": 200,
                 "y": 200
@@ -1757,6 +1881,24 @@
                 "x": 200,
                 "y": 200
             },
+            "weather_neural": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showCity": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "weather_neural_square": {
+                "enable": false,
+                "placementStrategy": "free",
+                "showCity": true,
+                "useSchemeBackground": false,
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
             "weather_pattern": {
                 "enable": false,
                 "placementStrategy": "free",
@@ -1868,6 +2010,7 @@
         "wpeNoAutoMute": false,
         "wpeNoFullscreenPause": false,
         "wpePauseWhenWindowsOpen": false,
+        "wpeRecordDuration": 15,
         "wpeScaling": "default",
         "wpeScreenSpan": "",
         "wpeSilent": true,
@@ -1901,6 +2044,12 @@
             "visualization": "resource"
         },
         "amoledBackground": false,
+        "audioVisualizer": {
+            "hideWhenIdle": false,
+            "lengthPx": 136,
+            "neuralVariant": "bars",
+            "sensitivity": 100
+        },
         "autoHide": {
             "enable": false,
             "hoverDelay": 0,
@@ -1927,7 +2076,8 @@
         "bluetooth": {
             "colorMode": "neutralContainer",
             "sculptShowName": true,
-            "sculptVariant": "card"
+            "sculptVariant": "card",
+            "showName": false
         },
         "bluetoothDevicesLayout": "expressive",
         "borderless": false,
@@ -1950,6 +2100,7 @@
         "cornerStyle": 0,
         "dashboardButton": {
             "colorMode": "neutral",
+            "iconSpacing": 8,
             "orbVariant": "filled",
             "sculptVariant": "cluster",
             "showAlarms": false,
@@ -2006,6 +2157,11 @@
             "askpassTerminalStyle": "pill",
             "autoHide": false,
             "auxiliaryBubble": true,
+            "bubbleLiquidity": 100,
+            "bubbleNews": true,
+            "bubbleStackFan": true,
+            "bubbleStackSize": 4,
+            "bubbleStyle": "classic",
             "centerInBar": false,
             "clickToExpand": false,
             "disableAiStatus": false,
@@ -2019,6 +2175,7 @@
             "disableDiscordVoice": false,
             "disableEarbuds": false,
             "disableEasyEffects": false,
+            "disableEvent": false,
             "disableFingerprint": false,
             "disableHealth": false,
             "disableKdeConnectInLocalSend": false,
@@ -2059,6 +2216,7 @@
             "pinMediaBubble": true,
             "shape": "island",
             "singleMonitorName": "",
+            "timerAtHand": false,
             "wallpaperBrowserStyle": "row"
         },
         "indicators": {
@@ -2180,7 +2338,9 @@
             "unit": "bytes"
         },
         "notificationButton": {
-            "colorMode": "secondaryContainer"
+            "colorMode": "secondaryContainer",
+            "recentCount": 3,
+            "recentIcons": false
         },
         "onlyShowOnSingleMonitor": false,
         "passwordManager": {
@@ -2318,6 +2478,7 @@
         "styles": {
             "activeWindow": "expressive",
             "aiPlanUsage": "expressive",
+            "audioVisualizer": "neural",
             "battery": "material",
             "bluetooth": "expressive",
             "clock": "material",
@@ -2396,6 +2557,7 @@
             "sculptVariant": "poster",
             "tesseraVariant": "paired"
         },
+        "widgetSpacing": 8,
         "workspaces": {
             "activeIndicatorOpacity": 100,
             "activeIndicatorShape": "Cookie9Sided",
@@ -2454,7 +2616,14 @@
             "showIntegrationNotices": true
         }
     },
+    "calculatorApp": {
+        "enable": true,
+        "openFloating": true
+    },
     "calendar": {
+        "dashboard": {
+            "automations": true
+        },
         "holidays": {
             "countryCode": "auto",
             "enable": true,
@@ -2462,10 +2631,12 @@
         },
         "locale": "en-GB",
         "timetable": {
+            "bedtimeBand": {
+                "enable": true
+            },
             "birthdays": {
                 "enable": false
             },
-            "defaultCalendar": "pedrolucasmunizpessoa@gmail.com",
             "googleColors": {
                 "enable": true,
                 "refreshHours": 6
@@ -2502,7 +2673,6 @@
             },
             "proximityColorGradient": false,
             "sportsEvents": true,
-            "subscriptions": [],
             "upcomingHorizonDays": 14
         }
     },
@@ -2510,7 +2680,11 @@
         "enable": true,
         "openFloating": true
     },
-    "configVersion": 35,
+    "cameraApp": {
+        "enable": true,
+        "openFloating": true
+    },
+    "configVersion": 36,
     "conflictKiller": {
         "autoKillNotificationDaemons": false,
         "autoKillTrays": true
@@ -2559,12 +2733,20 @@
         "dimInactiveIcons": false,
         "dockRadius": -1,
         "dockStyle": "dynamic_island",
+        "edgeShadow": false,
         "enable": false,
         "enableAppGroups": true,
         "enableAppTooltip": false,
         "enableMagnification": false,
         "enablePreview": true,
         "enableShapeMask": false,
+        "glass": {
+            "iconPlates": true,
+            "icons": true,
+            "tint": 0.3,
+            "widgets": true
+        },
+        "gradientBlur": false,
         "height": 60,
         "hideOnEmptyWorkspace": false,
         "hoverRegionHeight": 2,
@@ -2587,18 +2769,39 @@
         "onlyShowOnSingleMonitor": true,
         "pinnedOnStartup": false,
         "position": "left",
+        "revealCascade": true,
         "runningIndicatorLength": 10,
         "runningIndicatorMaxVisible": 5,
         "runningIndicatorNeutralColor": false,
         "runningIndicatorScaleWithDock": true,
         "runningIndicatorStyle": "dot",
         "runningIndicatorThickness": 3,
+        "scrollCyclesWindows": true,
         "shapeMask": "Circle",
         "showDividers": true,
         "showNotificationBadges": true,
         "showOnlyOnFocusedMonitor": true,
         "smartGrouping": false,
-        "widgetRadius": -1
+        "squareWidgetBackgrounds": true,
+        "weatherSquare": false,
+        "weatherStyle": "now",
+        "widgetColors": {
+            "backgroundOpacity": 1,
+            "overrides": [],
+            "scheme": ""
+        },
+        "widgetRadius": -1,
+        "widgetShapes": {
+            "livePreview": "",
+            "media": "",
+            "phone": "",
+            "pin": "",
+            "sports": "",
+            "stack": "",
+            "tasks": "",
+            "trash": "",
+            "weather": ""
+        }
     },
     "dockToPanel": {
         "alignToWorkspace": false,
@@ -2828,6 +3031,9 @@
             "easyEffects": {
                 "enable": true,
                 "side": "right"
+            },
+            "event": {
+                "enable": true
             },
             "fingerprint": {
                 "enable": true
@@ -3086,148 +3292,6 @@
         ],
         "warnLeadSec": 60
     },
-    "iiTools": {
-        "audio": {
-            "enable": true
-        },
-        "calendar": {
-            "colors": true,
-            "dedupe": true,
-            "enable": true,
-            "hidden": [],
-            "hideDeclined": true,
-            "notify": false,
-            "prefer": "khal",
-            "shown": [],
-            "write": true
-        },
-        "callAudio": {
-            "auto": true,
-            "enable": true
-        },
-        "calls": {
-            "enable": true,
-            "pauseMedia": true
-        },
-        "camera": {
-            "enable": true,
-            "output": "auto",
-            "useDroidcam": false
-        },
-        "clipboard": {
-            "enable": true,
-            "history": true
-        },
-        "deck": {
-            "commands": [],
-            "enable": true
-        },
-        "dnd": {
-            "enable": true,
-            "modes": [],
-            "phoneFollowsShell": true,
-            "phoneTurnsOn": "",
-            "shellFollowsPhone": true
-        },
-        "draw": {
-            "enable": true
-        },
-        "enable": true,
-        "files": {
-            "enable": true
-        },
-        "focus": {
-            "enable": true
-        },
-        "gallery": {
-            "enable": true
-        },
-        "handoff": {
-            "onLock": true
-        },
-        "liveUpdates": {
-            "enable": true
-        },
-        "look": {
-            "enable": true
-        },
-        "media": {
-            "enable": true
-        },
-        "mic": {
-            "enable": true,
-            "useDroidcam": false
-        },
-        "notifications": {
-            "enable": true
-        },
-        "otp": {
-            "autoCopy": true,
-            "clearAfter": 60,
-            "enable": true
-        },
-        "pcLink": {
-            "clipboard": true,
-            "enable": true
-        },
-        "pcLive": {
-            "enable": true
-        },
-        "pcMedia": {
-            "enable": true
-        },
-        "perf": {
-            "enable": true
-        },
-        "phoneData": {
-            "enable": true
-        },
-        "port": 47210,
-        "present": {
-            "enable": true
-        },
-        "primary": true,
-        "remote": {
-            "enable": true,
-            "power": true
-        },
-        "screen": {
-            "enable": true,
-            "keepPcAudio": true,
-            "wireless": true
-        },
-        "screenshots": {
-            "autoToPhone": true,
-            "enable": true
-        },
-        "share": {
-            "enable": true
-        },
-        "tailscale": {
-            "enable": true
-        },
-        "touchpad": {
-            "enable": true
-        },
-        "usage": {
-            "enable": true
-        },
-        "vitals": {
-            "enable": false
-        },
-        "voice": {
-            "enable": true
-        },
-        "wallSync": {
-            "enable": true
-        },
-        "wallpaper": {
-            "enable": true
-        },
-        "wol": {
-            "enable": true
-        }
-    },
     "interactions": {
         "deadPixelWorkaround": {
             "enable": false
@@ -3287,84 +3351,34 @@
         "touchpadGestures": {
             "bindings": [
                 {
-                    "action": "mediaPlayPause",
-                    "arg": "",
+                    "action": "move",
                     "direction": "swipe",
                     "fingers": 4,
-                    "kind": "shell",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "hyprland"
                 },
                 {
                     "action": "float",
-                    "arg": "",
                     "direction": "pinch",
                     "fingers": 4,
-                    "kind": "hyprland",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "hyprland"
                 },
                 {
                     "action": "workspace",
-                    "arg": "",
                     "direction": "horizontal",
                     "fingers": 3,
-                    "kind": "hyprland",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "hyprland"
                 },
                 {
                     "action": "scratchpadUp",
-                    "arg": "",
                     "direction": "up",
                     "fingers": 3,
-                    "kind": "lua",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "lua"
                 },
                 {
                     "action": "scratchpadDown",
-                    "arg": "",
                     "direction": "down",
                     "fingers": 3,
-                    "kind": "lua",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
-                },
-                {
-                    "action": "usage",
-                    "arg": "",
-                    "direction": "pinchout",
-                    "fingers": 3,
-                    "kind": "shell",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
-                },
-                {
-                    "action": "overview",
-                    "arg": "",
-                    "direction": "up",
-                    "fingers": 4,
-                    "kind": "tracked",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
-                },
-                {
-                    "action": "overview",
-                    "arg": "",
-                    "direction": "left",
-                    "fingers": 3,
-                    "kind": "shell",
-                    "mode": "",
-                    "mods": "",
-                    "scale": 1
+                    "kind": "lua"
                 }
             ],
             "enable": true,
@@ -3378,9 +3392,9 @@
             "defaultTargetLanguage": "auto",
             "engine": "auto",
             "sourceLanguage": "auto",
-            "targetLanguage": "hi"
+            "targetLanguage": "auto"
         },
-        "ui": "auto"
+        "ui": "en_US"
     },
     "launcher": {
         "pinnedApps": [
@@ -3423,6 +3437,7 @@
         "boardLight": "#f7f6f2",
         "boardPattern": "grid",
         "enable": true,
+        "hideInkOnClose": false,
         "mouseSmoothing": 60,
         "nativeCursor": false,
         "sheetMode": "workspace"
@@ -3432,6 +3447,7 @@
     },
     "lock": {
         "blur": {
+            "animateFromCorners": true,
             "enable": true,
             "extraZoom": 1.1,
             "radius": 100
@@ -3530,7 +3546,8 @@
         "dynamicAlbumColors": true,
         "filterDuplicatePlayers": true,
         "preferMusicPlayers": false,
-        "priorityPlayer": ""
+        "priorityPlayer": "",
+        "showUntaggedMedia": true
     },
     "mediaDownloader": {
         "addChapters": true,
@@ -3554,6 +3571,28 @@
         "videoResolution": "best",
         "writeThumbnail": false
     },
+    "monitorApp": {
+        "enable": true,
+        "history": true,
+        "openFloating": true
+    },
+    "musicApp": {
+        "downloads": {
+            "audioBitrate": 320,
+            "audioFormat": "mp3",
+            "configured": true,
+            "embedCoverArt": true,
+            "embedLyrics": true,
+            "embedMetadata": true,
+            "mediaType": "audio",
+            "organization": "subfolder",
+            "path": "$HOME/Music/ii-music",
+            "videoResolution": 720,
+            "writeM3u": false
+        },
+        "enable": true,
+        "openFloating": true
+    },
     "musicRecognition": {
         "interval": 4,
         "timeout": 16
@@ -3565,10 +3604,19 @@
         "autosaveDelay": 400,
         "defaultPaper": "plain",
         "enable": true,
+        "openFloating": true,
         "paperStrength": 50
     },
     "notifications": {
         "autoDndFullscreen": true,
+        "importance": {
+            "dndBypassApps": [],
+            "enable": true,
+            "generalApps": [],
+            "logClassification": false,
+            "priorityApps": [],
+            "silentApps": []
+        },
         "monitor": {
             "enable": false,
             "name": ""
@@ -3836,13 +3884,17 @@
         }
     },
     "policies": {
-        "ai": 0,
+        "ai": 1,
         "anki": 1,
         "phone": 1,
         "player": 1,
         "translator": 1,
         "wallpapers": 0,
         "weeb": 0
+    },
+    "programsApp": {
+        "enable": true,
+        "openFloating": true
     },
     "regionSelector": {
         "annotation": {
@@ -4350,6 +4402,10 @@
         "ssh": false,
         "stopDaemonWhenDisabled": false
     },
+    "textEditorApp": {
+        "enable": true,
+        "openFloating": true
+    },
     "tiling": {
         "coResize": {
             "adoptWorkspace": false,
@@ -4413,6 +4469,10 @@
         "avatarShape": "Cookie9Sided",
         "imageStyle": "custom"
     },
+    "videoApp": {
+        "enable": true,
+        "openFloating": true
+    },
     "vitals": {
         "assistant": {
             "enable": false
@@ -4420,6 +4480,8 @@
         "bedtime": {
             "enable": true
         },
+        "enable": true,
+        "openFloating": true,
         "retentionDays": 0,
         "stepsFrom": "auto"
     },
@@ -4485,6 +4547,10 @@
         "service": "wallhaven",
         "showAnimeResults": false,
         "sort": "favourites"
+    },
+    "weatherApp": {
+        "enable": true,
+        "openFloating": true
     },
     "windowSwitcher": {
         "currentMonitorOnly": false,
