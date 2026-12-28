@@ -65,9 +65,12 @@
             "version": "1.0.0",
             "configVersion": 36,
             "path": "presets/samurai",
-            "updatedAt": "2026-12-28T05:24:34Z",
+            "updatedAt": "2026-12-28T05:27:00Z",
             "wallpaper": "presets/samurai/wallpaper.jpg",
-            "banner": "presets/samurai/banner.jpg"
+            "banner": "presets/samurai/banner.jpg",
+            "screenshots": [
+                "presets/samurai/screenshots/1-08a4a3cf.png"
+            ]
         }
     ]
 }
