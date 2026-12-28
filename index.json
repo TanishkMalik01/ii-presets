@@ -57,6 +57,17 @@
             "screenshots": [
                 "presets/dark/screenshots/1-a710ab00.png"
             ]
+        },
+        {
+            "id": "samurai",
+            "name": "samurai",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 36,
+            "path": "presets/samurai",
+            "updatedAt": "2026-12-28T05:24:34Z",
+            "wallpaper": "presets/samurai/wallpaper.jpg",
+            "banner": "presets/samurai/banner.jpg"
         }
     ]
 }

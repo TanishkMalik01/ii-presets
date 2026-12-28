@@ -8,6 +8,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 - **Nokia** (`nokia`, v1.0.3)
 - **Batman** (`batman`, v1.0.2)
 - **dark** (`dark`, v1.0.1)
+- **samurai** (`samurai`, v1.0.0)
 
 ## How to Install
 
